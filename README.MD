@@ -1,6 +1,6 @@
 # England & Wales Housing Market Analysis: 2024 vs 2026
 
-![alt text](20261208-1201-08.0549826.gif)
+![alt text](visualzation/20261208-1201-08.0549826.gif)
 
 ## Project Overview
 
